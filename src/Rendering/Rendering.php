@@ -17,6 +17,7 @@ use RuntimeException;
  * The rendering class
  *
  * This class is the core for custom rendering use.
+ * @package orpheus-rendering
  */
 abstract class Rendering {
 	

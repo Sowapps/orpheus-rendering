@@ -9,6 +9,7 @@ namespace Orpheus\Rendering;
  * The raw rendering class
  *
  * A class to render module display without any treatment.
+ * @package orpheus-rendering
  */
 class RawRendering extends Rendering {
 	

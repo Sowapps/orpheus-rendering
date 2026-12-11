@@ -13,6 +13,7 @@ use RuntimeException;
  * The HTML rendering class
  *
  * A basic class to render HTML using PHP scripts.
+ * @package orpheus-rendering
  */
 class HtmlRendering extends Rendering {
 	

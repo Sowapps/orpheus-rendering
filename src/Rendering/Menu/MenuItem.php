@@ -6,6 +6,7 @@ namespace Orpheus\Rendering\Menu;
  * Class MenuItem
  *
  * @property bool $current
+ * @package orpheus-rendering
  */
 class MenuItem {
 	
